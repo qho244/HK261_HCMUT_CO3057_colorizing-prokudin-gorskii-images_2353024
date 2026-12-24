@@ -1,0 +1,27 @@
+image,channel,zncc-grad_residuals,zncc-grad_seed_independent,phase-grad_residuals,phase-grad_seed_independent,ssd-grad_residuals,ssd-grad_seed_independent,phase-int_residuals,phase-int_seed_independent
+boy,G,"(0,-1)",True,"(0,0)",True,"(0,-1)",True,"(0,0)",True
+boy,R,"(0,0)",True,"(0,0)",True,"(0,0)",True,"(0,0)",True
+emir,G,"(0,0)",True,"(0,0)",True,"(0,0)",True,"(0,0)",True
+emir,R,"(0,0)",True,"(0,0)",True,"(0,0)",True,"(0,0)",True
+girls,G,"(0,0)",True,"(0,0)",True,"(0,0)",True,"(0,0)",True
+girls,R,"(2,-1)",True,"(2,-1)",True,"(2,-1)",True,"(0,0)",True
+harvesters,G,"(0,0)",True,"(0,0)",True,"(0,0)",True,"(0,0)",True
+harvesters,R,"(2,-1)",True,"(1,-1)",True,"(2,-1)",True,"(0,0)",True
+icon,G,"(1,1)",True,"(1,1)",True,"(1,1)",True,"(0,0)",True
+icon,R,"(0,0)",True,"(0,0)",True,"(0,0)",True,"(0,0)",True
+lady,G,"(0,-2) (0,-1)",False,"(-1,-1) (0,-1)",False,"(0,-2) (0,-1)",False,"(0,0)",True
+lady,R,"(0,-2)",True,"(-1,-1)",True,"(0,-2)",True,"(0,0)",True
+melons,G,"(0,1)",True,"(0,0) (0,1)",False,"(0,1)",True,"(0,0)",True
+melons,R,"(0,1)",True,"(1,1)",True,"(0,1)",True,"(0,0)",True
+mosque,G,"(1,0)",True,"(1,0) (2,-2)",False,"(1,0)",True,"(0,0)",True
+mosque,R,"(0,0)",True,"(0,0) (0,1)",False,"(0,0)",True,"(0,0)",True
+onion_church,G,"(0,0)",True,"(0,-1)",True,"(0,0)",True,"(0,0)",True
+onion_church,R,"(1,0)",True,"(0,0) (1,0)",False,"(1,0)",True,"(0,0)",True
+self_portrait,G,"(-1,-1)",True,"(0,-1)",True,"(-1,-1)",True,"(0,0)",True
+self_portrait,R,"(0,0)",True,"(0,0)",True,"(0,0)",True,"(0,0)",True
+three_generations,G,"(1,-1)",True,"(0,-1)",True,"(1,-1)",True,"(0,0)",True
+three_generations,R,"(2,0)",True,"(1,0)",True,"(2,0)",True,"(0,0)",True
+village,G,"(1,0)",True,"(1,0)",True,"(1,0)",True,"(0,0)",True
+village,R,"(1,0)",True,"(1,0)",True,"(1,0)",True,"(0,0)",True
+workshop,G,"(0,0)",True,"(0,0)",True,"(0,0)",True,"(0,0)",True
+workshop,R,"(0,0)",True,"(0,0)",True,"(0,0)",True,"(0,0)",True

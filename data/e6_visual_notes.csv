@@ -1,0 +1,15 @@
+plate,rating,motion,damage,observation
+emir,slight fringes,no,no,centre sharp; thin magenta fringes along the door edges in the top-left corner
+mullah,slight fringes,yes,yes,leaves of the trees show coloured fringes; yellow blotches in one channel near the tree trunks (emulsion damage); fringes on the ground at the bottom right
+schoolboys,good,yes,yes,green edge on the turban of the boy in the centre (the boy moved between exposures); large green blotch on the wall at the top (damage in one frame)
+peonies,good,yes,no,leaves sharp; small white flowers in the grass doubled with coloured halos (wind)
+shirdor,slight fringes,no,no,walls and paving sharp at the centre; slight fringes at the paving edges in the bottom-right corner
+karlinskii,good,yes,no,water surface in the centre smeared in colour; grass at the bottom right doubled (wind)
+kivach,good,yes,no,"cliff and trees sharp; falling and flowing water streaked in red, green and blue"
+grouse,good,no,no,bird and grass sharp; plain background in the corners
+peasant_girls,slight fringes,yes,no,rainbow fringe on the plate held by the girl in the centre (it moved); horizontal fringes on the ground in the bottom corners
+church,slight fringes,no,yes,"domes sharp; yellow and blue fringes on the column edges in the bottom-right corner; yellow band along the top edge (blue frame missing there), not removed by the border crop"
+river,good,yes,no,cliff sharp; reflections on the water smeared in colour
+lake,good,yes,no,trees sharp; reeds at the bottom show strong coloured fringes (reeds moving in wind and water)
+tilework,slight fringes,yes,no,tile pattern fringed by several pixels in the top corners; red flowers at the bottom right fringed red/green (wind)
+market,slight fringes,no,no,produce sharp at the centre; yellow fringe along the roof edge in the top-right corner

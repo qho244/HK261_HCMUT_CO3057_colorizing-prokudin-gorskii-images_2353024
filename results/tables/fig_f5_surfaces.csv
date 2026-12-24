@@ -1,0 +1,4 @@
+feature,level,coarse_dy,coarse_dx,final_dx,final_dy,peak,second_peak
+intensity,3,18,-26,-205,141,0.3145,0.3111
+gradient,3,13,5,40,107,0.5511,0.4730
+phase-gradient,0,,,41.0000,106.0000,0.0511,

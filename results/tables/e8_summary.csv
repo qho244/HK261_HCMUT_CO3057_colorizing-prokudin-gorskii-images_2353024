@@ -1,0 +1,6 @@
+method,n,success_rate,success_rate_3px,mean_error_px,median_error_px,max_error_px,mean_seconds,label
+zncc-grad,78,0.9231,1.0000,0.8224,1.0000,2.2361,2.4514,ZNCC / gradient (main)
+phase-grad,78,0.9487,1.0000,0.7094,1.0000,2.8284,1.8691,Phase corr. / gradient
+cv-phase,78,1.0000,1.0000,0.8012,0.7871,1.7573,0.1645,OpenCV phaseCorrelate
+cv-ecc,78,0.8077,0.8974,3.3795,0.8904,50.2474,2.8388,"OpenCV ECC, identity start"
+cv-phase-ecc,78,0.8718,0.9615,1.5398,0.8527,23.0199,0.7832,OpenCV phaseCorrelate + ECC

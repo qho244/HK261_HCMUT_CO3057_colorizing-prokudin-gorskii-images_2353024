@@ -1,0 +1,7 @@
+key,value
+python,"3.11.9"
+numpy,"2.4.6"
+os,"Windows-10-10.0.26300-SP0"
+cpu,"12th Gen Intel(R) Core(TM) i5-12500H"
+logical_cpus,"16"
+ram_gb,"15.7"

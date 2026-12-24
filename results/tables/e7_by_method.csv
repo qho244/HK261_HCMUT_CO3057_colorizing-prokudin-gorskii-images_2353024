@@ -1,0 +1,5 @@
+method,n,success_rate,success_rate_3px,mean_error_px,median_error_px,max_error_px,mean_seconds
+zncc-grad,48,1.0000,1.0000,0.0417,0.0000,2.0000,13.1196
+zncc-int,48,0.9167,0.9167,22.8972,0.0000,320.7819,6.1706
+ssd-int,48,0.8542,0.8542,32.3982,0.0000,269.7425,4.9470
+phase-grad,48,1.0000,1.0000,0.0000,0.0000,0.0000,9.3205

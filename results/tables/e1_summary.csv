@@ -1,0 +1,9 @@
+method,n,success_rate,success_rate_3px,mean_error_px,median_error_px,max_error_px,mean_seconds,label
+ssd-int,78,0.8590,0.9231,2.6334,1.0000,95.2103,1.6533,SSD / intensity
+ssd-grad,78,0.9231,1.0000,0.8095,1.0000,2.2361,3.7591,SSD / gradient
+ncc-int,78,0.8846,0.9615,5.4104,1.0000,138.2208,1.6347,NCC / intensity
+ncc-grad,78,0.9231,1.0000,0.8224,1.0000,2.2361,3.6910,NCC / gradient
+zncc-int,78,0.8846,0.9615,6.9788,1.0000,199.4818,1.7407,ZNCC / intensity
+zncc-grad,78,0.9231,1.0000,0.8224,1.0000,2.2361,3.6903,ZNCC / gradient (main)
+phase-int,78,1.0000,1.0000,0.0000,0.0000,0.0000,1.1521,Phase corr. / intensity
+phase-grad,78,0.9487,1.0000,0.7094,1.0000,2.8284,2.6083,Phase corr. / gradient

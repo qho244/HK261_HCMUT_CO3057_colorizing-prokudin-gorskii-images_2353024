@@ -1,0 +1,8 @@
+numpy>=2.0
+pillow>=10.0
+tifffile>=2024.1
+matplotlib>=3.8
+pytest>=8.0
+pygments>=2.17
+# only used in experiments/e8_compare_libraries.py as a baseline, never in src/
+opencv-python-headless>=4.9

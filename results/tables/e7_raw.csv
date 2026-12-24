@@ -1,0 +1,193 @@
+case,scene,reference,seed,channel,method,gt_dx,gt_dy,est_dx,est_dy,error_px,seconds,frame_h,frame_w
+01_building,"building, many edges",my_01_building.jpg,0,G,zncc-grad,51,24,51,24,0.0000,14.3889,2252,3052
+01_building,"building, many edges",my_01_building.jpg,0,R,zncc-grad,-23,27,-23,27,0.0000,14.4919,2252,3052
+01_building,"building, many edges",my_01_building.jpg,0,G,zncc-int,51,24,51,24,0.0000,5.9036,2252,3052
+01_building,"building, many edges",my_01_building.jpg,0,R,zncc-int,-23,27,-23,27,0.0000,6.1945,2252,3052
+01_building,"building, many edges",my_01_building.jpg,0,G,ssd-int,51,24,51,24,0.0000,5.2856,2252,3052
+01_building,"building, many edges",my_01_building.jpg,0,R,ssd-int,-23,27,-23,27,0.0000,5.5643,2252,3052
+01_building,"building, many edges",my_01_building.jpg,0,G,phase-grad,51,24,51,24,0.0000,11.3698,2252,3052
+01_building,"building, many edges",my_01_building.jpg,0,R,phase-grad,-23,27,-23,27,0.0000,9.9374,2252,3052
+01_building,"building, many edges",my_01_building.jpg,1,G,zncc-grad,11,-25,11,-25,0.0000,14.4476,2252,3052
+01_building,"building, many edges",my_01_building.jpg,1,R,zncc-grad,-15,38,-15,38,0.0000,14.8830,2252,3052
+01_building,"building, many edges",my_01_building.jpg,1,G,zncc-int,11,-25,11,-25,0.0000,6.1965,2252,3052
+01_building,"building, many edges",my_01_building.jpg,1,R,zncc-int,-15,38,-15,38,0.0000,6.4287,2252,3052
+01_building,"building, many edges",my_01_building.jpg,1,G,ssd-int,11,-25,11,-25,0.0000,5.4145,2252,3052
+01_building,"building, many edges",my_01_building.jpg,1,R,ssd-int,-15,38,-15,38,0.0000,5.9502,2252,3052
+01_building,"building, many edges",my_01_building.jpg,1,G,phase-grad,11,-25,11,-25,0.0000,10.9754,2252,3052
+01_building,"building, many edges",my_01_building.jpg,1,R,phase-grad,-15,38,-15,38,0.0000,10.8391,2252,3052
+01_building,"building, many edges",my_01_building.jpg,2,G,zncc-grad,62,-26,62,-26,0.0000,14.4676,2252,3052
+01_building,"building, many edges",my_01_building.jpg,2,R,zncc-grad,61,68,61,68,0.0000,14.7832,2252,3052
+01_building,"building, many edges",my_01_building.jpg,2,G,zncc-int,62,-26,62,-26,0.0000,6.1145,2252,3052
+01_building,"building, many edges",my_01_building.jpg,2,R,zncc-int,61,68,61,68,0.0000,6.2843,2252,3052
+01_building,"building, many edges",my_01_building.jpg,2,G,ssd-int,62,-26,62,-26,0.0000,5.4581,2252,3052
+01_building,"building, many edges",my_01_building.jpg,2,R,ssd-int,61,68,61,68,0.0000,5.8666,2252,3052
+01_building,"building, many edges",my_01_building.jpg,2,G,phase-grad,62,-26,62,-26,0.0000,11.0644,2252,3052
+01_building,"building, many edges",my_01_building.jpg,2,R,phase-grad,61,68,61,68,0.0000,11.0792,2252,3052
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,0,G,zncc-grad,-65,9,-65,9,0.0000,14.5073,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,0,R,zncc-grad,41,-36,41,-36,0.0000,14.5199,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,0,G,zncc-int,-65,9,-65,9,0.0000,5.9648,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,0,R,zncc-int,41,-36,41,-36,0.0000,6.3814,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,0,G,ssd-int,-65,9,-65,9,0.0000,5.5432,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,0,R,ssd-int,41,-36,41,-36,0.0000,5.8714,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,0,G,phase-grad,-65,9,-65,9,0.0000,11.1306,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,0,R,phase-grad,41,-36,41,-36,0.0000,10.5998,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,1,G,zncc-grad,58,9,58,9,0.0000,14.6139,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,1,R,zncc-grad,19,-14,19,-14,0.0000,14.9554,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,1,G,zncc-int,58,9,58,9,0.0000,6.2141,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,1,R,zncc-int,19,-14,19,-14,0.0000,6.5309,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,1,G,ssd-int,58,9,58,9,0.0000,5.6220,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,1,R,ssd-int,19,-14,19,-14,0.0000,6.2408,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,1,G,phase-grad,58,9,58,9,0.0000,10.7387,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,1,R,phase-grad,19,-14,19,-14,0.0000,10.7100,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,2,G,zncc-grad,27,52,27,52,0.0000,14.3563,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,2,R,zncc-grad,-66,26,-66,26,0.0000,14.7853,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,2,G,zncc-int,27,52,27,52,0.0000,6.1182,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,2,R,zncc-int,-66,26,-66,26,0.0000,6.3792,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,2,G,ssd-int,27,52,27,52,0.0000,5.5576,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,2,R,ssd-int,-66,26,-66,26,0.0000,6.2643,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,2,G,phase-grad,27,52,27,52,0.0000,11.1237,3052,2252
+02_portrait,"portrait, smooth surfaces",my_02_portrait.jpg,2,R,phase-grad,-66,26,-66,26,0.0000,10.8137,3052,2252
+03_flat,large flat sky / water,my_03_flat.jpg,0,G,zncc-grad,46,24,46,24,0.0000,14.5420,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,0,R,zncc-grad,55,7,55,7,0.0000,14.4205,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,0,G,zncc-int,46,24,46,24,0.0000,6.0306,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,0,R,zncc-int,55,7,-146,-243,320.7819,17.5733,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,0,G,ssd-int,46,24,219,23,173.0029,5.6436,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,0,R,ssd-int,55,7,55,6,1.0000,5.0324,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,0,G,phase-grad,46,24,46,24,0.0000,10.6156,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,0,R,phase-grad,55,7,55,7,0.0000,10.8678,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,1,G,zncc-grad,-45,62,-45,62,0.0000,14.4982,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,1,R,zncc-grad,-4,-14,-4,-14,0.0000,14.6986,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,1,G,zncc-int,-45,62,-45,62,0.0000,5.8930,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,1,R,zncc-int,-4,-14,-215,-242,310.6525,17.8007,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,1,G,ssd-int,-45,62,208,61,253.0020,5.3319,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,1,R,ssd-int,-4,-14,203,-19,207.0604,5.1072,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,1,G,phase-grad,-45,62,-45,62,0.0000,10.4888,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,1,R,phase-grad,-4,-14,-4,-14,0.0000,10.9527,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,2,G,zncc-grad,8,0,8,0,0.0000,14.5873,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,2,R,zncc-grad,50,-28,50,-28,0.0000,14.3813,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,2,G,zncc-int,8,0,8,0,0.0000,5.8139,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,2,R,zncc-int,50,-28,-48,-246,239.0146,17.4416,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,2,G,ssd-int,8,0,222,-1,214.0023,5.5685,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,2,R,ssd-int,50,-28,242,-35,192.1276,5.0084,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,2,G,phase-grad,8,0,8,0,0.0000,10.7698,2252,3052
+03_flat,large flat sky / water,my_03_flat.jpg,2,R,phase-grad,50,-28,50,-28,0.0000,10.4659,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,0,G,zncc-grad,-37,-61,-37,-61,0.0000,14.7890,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,0,R,zncc-grad,-16,0,-14,0,2.0000,14.6071,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,0,G,zncc-int,-37,-61,-37,-61,0.0000,6.0801,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,0,R,zncc-int,-16,0,-16,0,0.0000,5.7507,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,0,G,ssd-int,-37,-61,-37,-61,0.0000,5.0177,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,0,R,ssd-int,-16,0,-16,0,0.0000,4.8492,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,0,G,phase-grad,-37,-61,-37,-61,0.0000,10.8722,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,0,R,phase-grad,-16,0,-16,0,0.0000,10.3536,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,1,G,zncc-grad,-60,-33,-60,-33,0.0000,14.3286,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,1,R,zncc-grad,-57,12,-57,12,0.0000,14.4151,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,1,G,zncc-int,-60,-33,-60,-33,0.0000,6.0192,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,1,R,zncc-int,-57,12,-57,12,0.0000,5.9420,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,1,G,ssd-int,-60,-33,-60,-33,0.0000,5.1931,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,1,R,ssd-int,-57,12,58,-232,269.7425,7.3965,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,1,G,phase-grad,-60,-33,-60,-33,0.0000,10.7199,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,1,R,phase-grad,-57,12,-57,12,0.0000,9.7504,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,2,G,zncc-grad,-63,-28,-63,-28,0.0000,14.6840,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,2,R,zncc-grad,-44,-26,-44,-26,0.0000,14.3501,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,2,G,zncc-int,-63,-28,-63,-28,0.0000,5.5284,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,2,R,zncc-int,-44,-26,72,-223,228.6154,8.0867,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,2,G,ssd-int,-63,-28,-63,-28,0.0000,4.9539,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,2,R,ssd-int,-44,-26,72,-242,245.1775,7.4651,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,2,G,phase-grad,-63,-28,-63,-28,0.0000,10.5031,2252,3052
+04_repetitive,repetitive pattern,my_04_repetitive.jpg,2,R,phase-grad,-44,-26,-44,-26,0.0000,8.4154,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,0,G,zncc-grad,-51,4,-51,4,0.0000,12.6560,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,0,R,zncc-grad,27,-10,27,-10,0.0000,13.5049,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,0,G,zncc-int,-51,4,-51,4,0.0000,4.8029,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,0,R,zncc-int,27,-10,27,-10,0.0000,4.9808,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,0,G,ssd-int,-51,4,-51,4,0.0000,4.5182,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,0,R,ssd-int,27,-10,27,-10,0.0000,4.1919,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,0,G,phase-grad,-51,4,-51,4,0.0000,8.2236,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,0,R,phase-grad,27,-10,27,-10,0.0000,8.9346,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,1,G,zncc-grad,-36,55,-36,55,0.0000,12.7273,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,1,R,zncc-grad,-58,-4,-58,-4,0.0000,12.9424,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,1,G,zncc-int,-36,55,-36,55,0.0000,4.9333,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,1,R,zncc-int,-58,-4,-58,-4,0.0000,4.7751,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,1,G,ssd-int,-36,55,-36,55,0.0000,4.4996,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,1,R,ssd-int,-58,-4,-58,-4,0.0000,4.3587,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,1,G,phase-grad,-36,55,-36,55,0.0000,8.5075,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,1,R,phase-grad,-58,-4,-58,-4,0.0000,9.0148,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,2,G,zncc-grad,29,-6,29,-6,0.0000,12.7617,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,2,R,zncc-grad,-29,-59,-29,-59,0.0000,12.9186,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,2,G,zncc-int,29,-6,29,-6,0.0000,4.7668,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,2,R,zncc-int,-29,-59,-29,-59,0.0000,4.9272,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,2,G,ssd-int,29,-6,29,-6,0.0000,4.3327,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,2,R,ssd-int,-29,-59,-29,-59,0.0000,4.3886,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,2,G,phase-grad,29,-6,29,-6,0.0000,8.3721,2252,3052
+05_red_blue,saturated red and blue,my_05_red_blue.jpg,2,R,phase-grad,-29,-59,-29,-59,0.0000,8.9854,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,0,G,zncc-grad,64,-30,64,-30,0.0000,14.1286,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,0,R,zncc-grad,-46,-33,-46,-33,0.0000,10.7909,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,0,G,zncc-int,64,-30,64,-30,0.0000,4.8945,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,0,R,zncc-int,-46,-33,-46,-33,0.0000,4.6262,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,0,G,ssd-int,64,-30,64,-30,0.0000,4.3969,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,0,R,ssd-int,-46,-33,-46,-33,0.0000,4.1445,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,0,G,phase-grad,64,-30,64,-30,0.0000,8.6937,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,0,R,phase-grad,-46,-33,-46,-33,0.0000,7.6313,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,1,G,zncc-grad,-27,58,-27,58,0.0000,14.2246,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,1,R,zncc-grad,-38,26,-38,26,0.0000,10.9694,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,1,G,zncc-int,-27,58,-27,58,0.0000,4.8734,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,1,R,zncc-int,-38,26,-38,26,0.0000,4.6701,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,1,G,ssd-int,-27,58,-27,58,0.0000,4.5082,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,1,R,ssd-int,-38,26,-38,26,0.0000,3.7889,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,1,G,phase-grad,-27,58,-27,58,0.0000,8.8904,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,1,R,phase-grad,-38,26,-38,26,0.0000,8.1911,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,2,G,zncc-grad,-21,-64,-21,-64,0.0000,12.9386,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,2,R,zncc-grad,-8,55,-8,55,0.0000,10.5924,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,2,G,zncc-int,-21,-64,-21,-64,0.0000,4.5638,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,2,R,zncc-int,-8,55,-8,55,0.0000,4.7750,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,2,G,ssd-int,-21,-64,-21,-64,0.0000,3.9377,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,2,R,ssd-int,-8,55,-8,55,0.0000,4.3007,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,2,G,phase-grad,-21,-64,-21,-64,0.0000,8.5593,2252,3052
+06_lowlight,low light,my_06_lowlight.jpg,2,R,phase-grad,-8,55,-8,55,0.0000,8.6297,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,0,G,zncc-grad,25,31,25,31,0.0000,10.2664,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,0,R,zncc-grad,-26,-39,-26,-39,0.0000,11.1733,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,0,G,zncc-int,25,31,25,31,0.0000,4.7841,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,0,R,zncc-int,-26,-39,-26,-39,0.0000,4.7660,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,0,G,ssd-int,25,31,25,31,0.0000,4.2127,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,0,R,ssd-int,-26,-39,-26,-39,0.0000,4.1931,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,0,G,phase-grad,25,31,25,31,0.0000,8.4193,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,0,R,phase-grad,-26,-39,-26,-39,0.0000,7.9166,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,1,G,zncc-grad,8,30,8,30,0.0000,10.3677,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,1,R,zncc-grad,9,29,9,29,0.0000,10.9924,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,1,G,zncc-int,8,30,8,30,0.0000,4.8093,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,1,R,zncc-int,9,29,9,29,0.0000,4.8136,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,1,G,ssd-int,8,30,8,30,0.0000,4.3621,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,1,R,ssd-int,9,29,9,29,0.0000,4.2655,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,1,G,phase-grad,8,30,8,30,0.0000,8.5106,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,1,R,phase-grad,9,29,9,29,0.0000,7.8351,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,2,G,zncc-grad,47,13,47,13,0.0000,10.5208,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,2,R,zncc-grad,-8,1,-8,1,0.0000,10.9474,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,2,G,zncc-int,47,13,47,13,0.0000,5.1007,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,2,R,zncc-int,-8,1,-8,1,0.0000,4.5132,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,2,G,ssd-int,47,13,47,13,0.0000,4.2454,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,2,R,ssd-int,-8,1,-8,1,0.0000,4.3598,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,2,G,phase-grad,47,13,47,13,0.0000,8.2696,2252,3052
+07_foliage,dense foliage,my_07_foliage.jpg,2,R,phase-grad,-8,1,-8,1,0.0000,7.5844,2252,3052
+08_free,free choice (park),my_08_free.jpg,0,G,zncc-grad,39,-49,39,-49,0.0000,10.7552,2252,3052
+08_free,free choice (park),my_08_free.jpg,0,R,zncc-grad,-34,-26,-34,-26,0.0000,10.6862,2252,3052
+08_free,free choice (park),my_08_free.jpg,0,G,zncc-int,39,-49,39,-49,0.0000,4.7388,2252,3052
+08_free,free choice (park),my_08_free.jpg,0,R,zncc-int,-34,-26,-34,-26,0.0000,4.4392,2252,3052
+08_free,free choice (park),my_08_free.jpg,0,G,ssd-int,39,-49,39,-49,0.0000,4.2759,2252,3052
+08_free,free choice (park),my_08_free.jpg,0,R,ssd-int,-34,-26,-34,-26,0.0000,4.5816,2252,3052
+08_free,free choice (park),my_08_free.jpg,0,G,phase-grad,39,-49,39,-49,0.0000,7.8642,2252,3052
+08_free,free choice (park),my_08_free.jpg,0,R,phase-grad,-34,-26,-34,-26,0.0000,6.1860,2252,3052
+08_free,free choice (park),my_08_free.jpg,1,G,zncc-grad,-65,-62,-65,-62,0.0000,11.3010,2252,3052
+08_free,free choice (park),my_08_free.jpg,1,R,zncc-grad,2,-31,2,-31,0.0000,10.5264,2252,3052
+08_free,free choice (park),my_08_free.jpg,1,G,zncc-int,-65,-62,-65,-62,0.0000,4.4273,2252,3052
+08_free,free choice (park),my_08_free.jpg,1,R,zncc-int,2,-31,2,-31,0.0000,4.5220,2252,3052
+08_free,free choice (park),my_08_free.jpg,1,G,ssd-int,-65,-62,-65,-62,0.0000,4.5384,2252,3052
+08_free,free choice (park),my_08_free.jpg,1,R,ssd-int,2,-31,2,-31,0.0000,3.7016,2252,3052
+08_free,free choice (park),my_08_free.jpg,1,G,phase-grad,-65,-62,-65,-62,0.0000,7.9942,2252,3052
+08_free,free choice (park),my_08_free.jpg,1,R,phase-grad,2,-31,2,-31,0.0000,5.7437,2252,3052
+08_free,free choice (park),my_08_free.jpg,2,G,zncc-grad,-59,18,-59,18,0.0000,11.1151,2252,3052
+08_free,free choice (park),my_08_free.jpg,2,R,zncc-grad,-17,49,-17,49,0.0000,10.4300,2252,3052
+08_free,free choice (park),my_08_free.jpg,2,G,zncc-int,-59,18,-59,18,0.0000,4.5497,2252,3052
+08_free,free choice (park),my_08_free.jpg,2,R,zncc-int,-17,49,-17,49,0.0000,4.4642,2252,3052
+08_free,free choice (park),my_08_free.jpg,2,G,ssd-int,-59,18,-59,18,0.0000,4.5284,2252,3052
+08_free,free choice (park),my_08_free.jpg,2,R,ssd-int,-17,49,-17,49,0.0000,3.6174,2252,3052
+08_free,free choice (park),my_08_free.jpg,2,G,phase-grad,-59,18,-59,18,0.0000,8.1241,2252,3052
+08_free,free choice (park),my_08_free.jpg,2,R,phase-grad,-17,49,-17,49,0.0000,5.1438,2252,3052

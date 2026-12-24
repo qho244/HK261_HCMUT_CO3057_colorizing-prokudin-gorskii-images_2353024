@@ -424,3 +424,11 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# --- project specific ---
+# full-resolution LoC TIFF scans (~35 MB each): fetched by data/download_plates.py
+data/plates_tif/
+*.part
+.pytest_cache/
+.venv/
+*.py[cod]
